@@ -1,16 +1,37 @@
-# React + Vite
+# React Frontend Tasks
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This project contains two React practice tasks:
 
-Currently, two official plugins are available:
+1. A reusable employee profile card built using props
+2. A login form with validation using Formik and Yup
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Technologies Used
 
-## React Compiler
+- React
+- Vite
+- Formik
+- Yup
+- CSS
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Features
 
-## Expanding the ESLint configuration
+### Employee Profile Card
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Reusable employee card component
+- Employee details passed through props
+- Multiple cards rendered from an employee data array
+- Responsive card layout
+
+### Login Form
+
+- Email and password fields
+- Required field validation
+- Email format validation
+- Minimum password length validation
+- Basic success message after valid submission
+
+## Running the Project
+
+```bash
+npm install
+npm run dev
